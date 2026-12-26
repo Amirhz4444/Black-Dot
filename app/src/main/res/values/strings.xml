@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Black Dot</string>
+
+    <!-- Brand & Common -->
+    <string name="brand_black_dot">BLACK DOT</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_endless">ENDLESS MODE</string>
+    <string name="action_daily">DAILY</string>
+    <string name="action_themes">THEMES</string>
+    <string name="action_badges">BADGES</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_mute">Mute audio</string>
+    <string name="action_unmute">Unmute audio</string>
+    <string name="action_pause">Pause game</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_home">HOME</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_share_score">SHARE SCORE</string>
+    <string name="action_play_endless">ENTER ENDLESS</string>
+    <string name="action_equip">EQUIP</string>
+    <string name="action_equipped">EQUIPPED</string>
+    <string name="action_locked">LOCKED</string>
+    <string name="action_reset">RESET</string>
+    <string name="action_cancel">CANCEL</string>
+
+    <!-- Home -->
+    <string name="label_best_score">BEST SCORE</string>
+    <string name="label_level_short">LVL %1$02d</string>
+    <string name="label_daily_done">CLEARED</string>
+    <string name="label_daily_ready">NEW</string>
+    <string name="label_streak">STREAK %1$d</string>
+
+    <!-- Gameplay -->
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_new_best">NEW BEST</string>
+    <string name="label_left">LEFT</string>
+    <string name="label_endless_mode">ENDLESS</string>
+    <string name="label_daily_mode">DAILY</string>
+    <string name="label_level_header">LEVEL %1$02d</string>
+    <string name="label_tap_to_shoot">TAP ANYWHERE TO SHOOT</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_level_cleared">CLEARED</string>
+    <string name="label_daily_cleared">DAILY CLEARED</string>
+    <string name="label_campaign_cleared">ALL LEVELS CLEARED</string>
+    <string name="label_game_over">GAME OVER</string>
+    <string name="label_unlocked_prefix">UNLOCKED: %1$s</string>
+
+    <!-- Share -->
+    <string name="share_chooser_title">Share your score</string>
+    <string name="share_text_standard">I scored %1$d in BLACK DOT. Can you beat me?</string>
+    <string name="share_text_endless">I scored %1$d in BLACK DOT Endless Mode. Can you beat me?</string>
+    <string name="share_text_daily">I cleared today\'s BLACK DOT Daily Challenge (%1$d). Can you beat me?</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_sound">Sound Effects</string>
+    <string name="settings_sound_desc">Synthesized tick, hit, and collision audio</string>
+    <string name="settings_haptics">Haptics</string>
+    <string name="settings_haptics_desc">Subtle tactile pulse on launch and impact</string>
+    <string name="settings_numbers">Needle Numbers</string>
+    <string name="settings_numbers_desc">Display remaining shot order on needle heads</string>
+    <string name="settings_reset_title">Reset Progress</string>
+    <string name="settings_reset_desc">Clear scores, unlocked themes, and milestones</string>
+    <string name="settings_reset_dialog_title">Reset all progress?</string>
+    <string name="settings_reset_dialog_body">Your best scores, daily streak, achievements, and unlocked themes will be cleared permanently.</string>
+    <string name="settings_stats_heading">STATISTICS</string>
+    <string name="settings_stat_needles">Total Needles Attached</string>
+    <string name="settings_stat_highest_level">Highest Level Reached</string>
+    <string name="settings_stat_endless_best">Best Endless Score</string>
+    <string name="settings_stat_daily_streak">Daily Streak</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- Themes -->
+    <string name="themes_title">THEMES</string>
+    <string name="themes_subtitle">Strict monochrome editions unlocked through play.</string>
+    <string name="theme_classic_name">Classic</string>
+    <string name="theme_classic_desc">Pure white canvas, solid black core</string>
+    <string name="theme_inverted_name">Obsidian</string>
+    <string name="theme_inverted_desc">Pure black canvas, razor white core</string>
+    <string name="theme_inverted_req">Reach Level 3 or score 25</string>
+    <string name="theme_wireframe_name">Wireframe</string>
+    <string name="theme_wireframe_desc">Architectural ring core &amp; hollow pins</string>
+    <string name="theme_wireframe_req">Reach Level 5 or score 50</string>
+    <string name="theme_diamond_name">Facet</string>
+    <string name="theme_diamond_desc">Double-ring target &amp; diamond needles</string>
+    <string name="theme_diamond_req">Reach Level 8 or score 80</string>
+    <string name="theme_eclipse_name">Eclipse</string>
+    <string name="theme_eclipse_desc">Inverted concentric rings &amp; sharp diamonds</string>
+    <string name="theme_eclipse_req">Clear Daily Challenge or Level 12</string>
+
+    <!-- Achievements -->
+    <string name="badges_title">MILESTONES</string>
+    <string name="badges_subtitle">%1$d of %2$d achieved</string>
+    <string name="ach_first_stick_title">First Contact</string>
+    <string name="ach_first_stick_desc">Attach your very first needle</string>
+    <string name="ach_precision_10_title">Steady Hand</string>
+    <string name="ach_precision_10_desc">Attach 25 needles in total</string>
+    <string name="ach_level_5_title">Orbit Five</string>
+    <string name="ach_level_5_desc">Complete Level 5</string>
+    <string name="ach_level_10_title">Double Digits</string>
+    <string name="ach_level_10_desc">Complete Level 10</string>
+    <string name="ach_endless_20_title">Flow State</string>
+    <string name="ach_endless_20_desc">Score 20 in Endless Mode</string>
+    <string name="ach_endless_40_title">Metronome</string>
+    <string name="ach_endless_40_desc">Score 40 in Endless Mode</string>
+    <string name="ach_daily_victor_title">Daily Precision</string>
+    <string name="ach_daily_victor_desc">Complete a Daily Challenge</string>
+    <string name="ach_collector_title">Minimalist Curator</string>
+    <string name="ach_collector_desc">Unlock 3 monochrome themes</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_home_illustration">Animated rotating Black Dot illustration</string>
+    <string name="cd_gameplay_canvas">Black Dot arcade gameplay board. Tap anywhere to fire a needle.</string>
+    <string name="cd_theme_preview">%1$s theme preview</string>
+</resources>

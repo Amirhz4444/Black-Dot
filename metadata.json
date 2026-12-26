@@ -1,0 +1,6 @@
+{
+  "name": "Black Dot",
+  "description": "Minimalist black-and-white precision arcade game. Time your shots, attach needles to the rotating core, and beat the daily challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
